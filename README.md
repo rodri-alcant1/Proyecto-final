@@ -89,6 +89,14 @@ npm install ../componentes-usuarios/componentes-usuarios-1.0.0.tgz
 
 Además, paso captura de como se ve el resultado final de la página (solo hubo un problema y es que al parecer se ha caido la página de "randomuser")
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png) | Aquí está la prueba, llego a esta conclusión ya que en clase cuando lo probe si me funcionaba sin problema |
+![Inicio de página](image.png)
+![Usuarios cargados](image-1.png)
+![Prueba de error de la página randomuser](image-2.png) | Aquí está la prueba, llego a esta conclusión ya que en clase cuando lo probe si me funcionaba sin problema |
+
+El siguiente enlace permitira ver como ha sido el resultado en Figma, además agrego imagenes en las cuales se ve el resultado en la parte de la edición de Figma.
+![1. Inicio](image-4.png)
+![2. Resultados](image-7.png)
+![3. Error](image-3.png) (En caso no hubiera usuarios)
+![Componentes usados en el Figma](image-6.png) (Son los componentes creados para reutilizar en Figma)
+
+https://www.figma.com/proto/rK3ZnDQ5J6c0Cqw3nMN0tD/Proyecto-final---Prototipo-Usuarios?timeline=keyframe&node-id=1-10&p=f&t=dFzATQIxibdIGrxk-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A10
