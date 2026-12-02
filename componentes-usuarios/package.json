@@ -1,0 +1,25 @@
+{
+  "name": "componentes-usuarios",
+  "version": "1.0.0",
+  "description": "Componentes React reutilizables: carga de usuarios (hook), botón de acción y lista de usuarios",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --format=esm --jsx=automatic --loader:.js=jsx --external:react --external:react/jsx-runtime --outfile=dist/index.js",
+    "empaquetar": "npm run build && npm pack"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "license": "ISC"
+}

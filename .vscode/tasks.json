@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Instalar dependencias del frontend",
+      "type": "shell",
+      "command": "cd frontend && npm install",
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend (API :3000)",
+      "type": "shell",
+      "command": "npm start",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend (React :5173)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Arrancar todo",
+      "dependsOn": ["Backend (API :3000)", "Frontend (React :5173)"],
+      "problemMatcher": []
+    }
+  ]
+}

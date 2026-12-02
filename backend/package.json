@@ -1,0 +1,12 @@
+{
+  "name": "backend-api-usuarios",
+  "version": "1.0.0",
+  "description": "API REST sencilla con Node.js puro (módulo http), sin dependencias",
+  "type": "module",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "node --watch api.js"
+  },
+  "license": "ISC"
+}
